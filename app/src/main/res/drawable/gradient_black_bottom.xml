@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:angle="90"
+        android:startColor="#80000000"
+        android:endColor="#00000000"
+        android:type="linear" />
+    <!--
+        angle="90": 从下往上渐变
+        startColor: 底部颜色，半透明黑色 (#80000000)
+        endColor: 顶部颜色，全透明 (#00000000)
+    -->
+</shape>

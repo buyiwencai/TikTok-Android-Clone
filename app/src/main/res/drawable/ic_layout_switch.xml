@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!--
+        还原细节：
+        1. strokeWidth="2.5" -> 加粗线条，还原截图的厚实感
+        2. strokeLineCap="round" -> 还原端点的圆润感
+        3. strokeLineJoin="round" -> 还原箭头拐角的圆润感
+        4. 颜色用 #C0C0C0 浅灰
+    -->
+
+    <!-- 上面的箭头：指向右 -->
+    <path
+        android:strokeColor="#C0C0C0"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="
+            M 5,8 L 19,8
+            M 15,4 L 19,8 L 15,12" />
+    <!--
+        路径解释：
+        M 5,8 L 19,8 -> 画一根横线从左到右
+        M 15,4 L 19,8 L 15,12 -> 画右边的箭头头 (>)
+    -->
+
+    <!-- 下面的箭头：指向左 -->
+    <path
+        android:strokeColor="#C0C0C0"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="
+            M 19,16 L 5,16
+            M 9,12 L 5,16 L 9,20" />
+    <!--
+        路径解释：
+        M 19,16 L 5,16 -> 画一根横线从右到左
+        M 9,12 L 5,16 L 9,20 -> 画左边的箭头头 (<)
+    -->
+
+</vector>

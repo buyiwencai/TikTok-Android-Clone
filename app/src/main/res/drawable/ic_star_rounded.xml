@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="30dp"
+    android:height="30dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:alpha="0.8">
+    <!--
+        🔥 关键点 1：把透明度(alpha)移到最外层
+        0.8 就代表 80% 的不透明度
+    -->
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M12,17.27 L18.18,21 L16.54,13.97 L22,9.24 L14.81,8.62 L12,2 L9.19,8.62 L2,9.24 L7.45,13.97 L5.82,21 L12,17.27Z" />
+
+    <!--
+        🔥 关键点 2：
+        fillColor 和 strokeColor 都改成【纯实心】的颜色 (#FFFFFF)。
+        这样填充和描边就会完美融合，不会有重叠痕迹。
+
+        然后最外层的 android:alpha="0.8" 会把这一整块实心的白色变透。
+    -->
+
+</vector>

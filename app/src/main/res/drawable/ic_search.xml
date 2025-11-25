@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!--
+        修改说明：
+        1. 圆圈位置微调：圆心移到了 (10.5, 10.5)，给右下角留出更多空间
+        2. 手柄拉长：起点从 (16.5) 提前到了 (15.5)，终点从 (21) 延长到了 (22.5)
+    -->
+    <path
+        android:strokeColor="#C0C0C0"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="
+            M 10.5,10.5 m -7,0 a 7,7 0 1,1 14,0 a 7,7 0 1,1 -14,0
+            M 15.5,15.5 L 22.5,22.5" />
+
+</vector>
